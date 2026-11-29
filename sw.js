@@ -1,4 +1,4 @@
-const CACHE_NAME = "ritmo-v10";
+const CACHE_NAME = "ritmo-v11";
 
 const ASSETS = [
   "./",
